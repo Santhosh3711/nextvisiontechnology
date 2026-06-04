@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="100%" height="100%">
+  <rect width="200" height="150" fill="#0D1117" rx="8"/>
+  <rect x="55" y="15" width="90" height="120" fill="#161B22" rx="10" stroke="#00D4AA" stroke-width="2"/>
+  <!-- Screen -->
+  <rect x="67" y="25" width="66" height="40" fill="#0D1117" rx="2" stroke="#374151"/>
+  <circle cx="100" cy="45" r="12" fill="none" stroke="#10B981" stroke-width="1.5"/>
+  <!-- Fingerprint pad -->
+  <rect x="75" y="78" width="50" height="45" fill="#0D1117" rx="4" stroke="#374151"/>
+  <!-- Scanner detail -->
+  <path d="M85 90 C 85 85, 115 85, 115 90 M88 98 C 88 93, 112 93, 112 98 M92 106 C 92 102, 108 102, 108 106 M96 112 C 96 110, 104 110, 104 112" stroke="#10B981" stroke-width="2" fill="none"/>
+  <!-- Status light bar -->
+  <rect x="67" y="15" width="66" height="3" fill="#10B981" rx="1.5"/>
+</svg>
